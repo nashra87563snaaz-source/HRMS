@@ -1,0 +1,6 @@
+{
+  "name": "Human Resource Management System (HRMS)",
+  "description": "Every Workday, Perfectly Aligned. A comprehensive HR system featuring role-based dashboards, attendance tracking, leave requests, and payroll management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
